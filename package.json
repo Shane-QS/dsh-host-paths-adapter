@@ -1,0 +1,24 @@
+{
+    "name":  "dsh-host-paths-adapter",
+    "version":  "1.0.0",
+    "private":  true,
+    "description":  "DSH 桌面端拖文件夹路径适配：把 preload 的 __DSH_DESKTOP_FILE_PATH__ 桥接成会话 UI 需要的 __DSH_HOST_PATHS__，让聊天框可以直接拖入文件/文件夹并给出 @路径 引用。",
+    "type":  "module",
+    "exports":  {
+                    ".":  "./index.js",
+                    "./client":  "./client.js",
+                    "./package.json":  "./package.json"
+                },
+    "dsh":  {
+                "bundle":  {
+                               "patch":  "./cordis.patch.yml"
+                           },
+                "client":  {
+                               "platform":  "web",
+                               "immediately":  true,
+                               "inject":  [
+
+                                          ]
+                           }
+            }
+}

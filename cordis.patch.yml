@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-host-paths-adapter
+      name: 'dsh-host-paths-adapter'
